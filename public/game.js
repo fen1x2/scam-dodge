@@ -86,3 +86,5 @@ function shareGame() {
   tg.openTelegramLink(`https://t.me{encodeURIComponent('Я сделал $' + best + ' в SCAM DODGE 3D! Попробуй побить 👇')}`);
 }
 loop();
+document.querySelector('.btn-play').addEventListener('click', startGame);
+document.querySelector('.btn-play').addEventListener('touchend', function(e) { e.preventDefault(); startGame(); });
